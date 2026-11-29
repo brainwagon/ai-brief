@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-10-30",
-   "recorded_at": "2026-10-30T13:02:21Z",
-   "identities": [
-    "DenisSergeevitch/ex-ussr-kinship-research",
-    "DrWhax/unfairplay",
-    "KillaBoi/StealMyBitcoin-PoC",
-    "Motionsites-AI/claude-skill",
-    "OpenBMB/MiniCPM-OCR",
-    "ZiChuanLan/agent-purge",
-    "andyhuo520/digital-human-koubo",
-    "anhao/ai-pose-gallery-zh",
-    "anonnerdfrenzy/survival-llm",
-    "aschmelyun/print-my-profile-pic",
-    "blakeandersonw/ai-app-playbook",
-    "ccch1mneyyy/dsh-Go",
-    "daveebbelaar/bama",
-    "deepopen-com/deepopen-3d-webs",
-    "designfuchen/word-atlas",
-    "interplains/Zero-Breach-Toolkit",
-    "kargulstudio/calender-app-design",
-    "mirkobrombin/raven",
-    "misshexa66/OunceCake",
-    "mizorewww/gdirect",
-    "paipiange/nvzhuang",
-    "qybaihe/bla",
-    "rddmwmddr/android-ad-cleaner",
-    "smithjohn78390/tongjiang-lab",
-    "songjianyang/xss-audit",
-    "t3dotgg/tstack",
-    "unclebob/ub-mode",
-    "valentderah/totk-pc-recomp",
-    "yaojingang/GEOInflow",
-    "zeabur-oss/zeabur"
-   ]
-  },
-  {
    "date": "2026-10-31",
    "recorded_at": "2026-10-31T13:10:15Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "solv4626/steam-achievement-manager-windows",
     "trustno1-coder/VIctory-NVIDIA",
     "umbradev315/ffmpeg-video-audio-converter"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "recorded_at": "2026-11-29T14:06:33Z",
+   "identities": [
+    "Ash793318/windows-hardware-monitor",
+    "Basil0879/steam-game-idler",
+    "Codelab781/windows-clipboard-sync-manager",
+    "DeadInternetStudios/100x-engineer-skill",
+    "DoubleGhosty/cool_fox",
+    "Leaf82770/windows-mica-backdrop-customizer",
+    "Loris-593/notebook-fan-control-windows",
+    "Marvisak/VIctory",
+    "ProjectLeonida/mandy",
+    "Quill400/windows-image-viewer",
+    "Reukix/Reloc",
+    "Riven-639/windows-dwm-blur-glass-customizer",
+    "Umbra9179/clipboard-history-manager-windows",
+    "ZigZagBoi1/ScarlettPort",
+    "alesha-pro/llm.asm",
+    "flint63-code/gitdesk-windows",
+    "fxceless/victory-fork",
+    "gary23w/f-ck_data_brokers",
+    "hollow-445/windows-keyboard-manager",
+    "lsernau/grh-lean",
+    "mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "nexu-io/opengame",
+    "nocta1554/windows-video-downloader-gui",
+    "peak85-sketch/stardew-valley-mod-manager",
+    "quartzdev666/windows-pdf-editor",
+    "riveran0226/windows-explorer-blur-mica",
+    "solv4626/steam-achievement-manager-windows",
+    "trustno1-coder/VIctory-NVIDIA",
+    "umbradev315/ffmpeg-video-audio-converter",
+    "zortos293/XSEmu"
    ]
   }
  ]
