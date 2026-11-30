@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-10-31",
-   "recorded_at": "2026-10-31T13:10:15Z",
-   "identities": [
-    "CohereLabs/10-2026-qwen-investigation-traces",
-    "CohereLabsCommunity/CulturalRiddles",
-    "ILSVRC/imagenet-1k",
-    "Manusagents/GPT-5.5-Gemini-3.1-Pro-Grok-4-Claude-Fable-5-Mythos-5-Qwen-3.7-Max-and-more-Distillation-Dataset",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "Rapidata/text-to-3d-with-llm-code",
-    "Reizxn/HolyCyber",
-    "TheAgenticDataCompany/open-yap-1k",
-    "Vyber07/cyber-security",
-    "XiaomiMiMo/MiMo-V2.6-RL-oss",
-    "Zhanli-Li/DataWorld-Bench",
-    "Zhanli-Li/DataWorld-Train-2k-part1",
-    "Zhanli-Li/DataWorld-Train-2k-part2",
-    "baidu/MarathonDocBench",
-    "bones-studio/seed",
-    "ccore/ThreeJS-3D-Scenes",
-    "codepawl/simready-glb",
-    "datasocial/tiktok-5.6B-videos",
-    "fka/prompts.chat",
-    "gaia-benchmark/GAIA",
-    "hongzhuyi/VDEBench",
-    "lerobot/FineART",
-    "nvidia/Granary-v2",
-    "nvidia/Nemotron-Personas-Vietnam",
-    "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
-    "nvidia/simready-assets",
-    "nvidia/simready-central-library",
-    "scenario-labs/3d-collection",
-    "secemp9/arxiv-complete",
-    "venvoo/china-a-share-l2-level2-limit-order-book-tick-data"
-   ]
-  },
-  {
    "date": "2026-11-01",
    "recorded_at": "2026-11-01T14:04:12Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "nvidia/simready-assets",
     "xlangai/RoboWild",
     "yurun-chen/EgoUseBench"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "recorded_at": "2026-11-30T14:01:28Z",
+   "identities": [
+    "Angais/pixel-art-atlas-1.4m",
+    "Digitaluz/uzbek-language-corpus",
+    "HuggingFaceFW/fineweb",
+    "ILSVRC/imagenet-1k",
+    "Interhuman/social-signal-bench",
+    "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+    "Lego-X/UXInteract",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "Sandflow/sand3d-nature",
+    "Vyber07/cyber-security",
+    "bones-studio/seed",
+    "bumbuboon/llm-course-final-2026",
+    "cais/hle",
+    "ccore/CCORE-Web-Designs",
+    "ccore/ThreeJS-3D-Scenes-v2",
+    "codepawl/kicad-3d-glb",
+    "common-pile/youtube",
+    "datapointai/multilingual-tts-ad-human-preferences-270k",
+    "facedev0/cs2-chat-toxicity-5m",
+    "fka/prompts.chat",
+    "google/physical-engineerings-last-exam",
+    "inclusionAI/LingSante-MedGuard",
+    "liumindmind/Fable-Kawaii-3D-ThreeJS",
+    "nvidia/PhysicalAI-Autonomous-Vehicles",
+    "nvidia/PhysicalAI-Human-1M-100K",
+    "nvidia/USDCraft-10K",
+    "nvidia/simready-assets",
+    "roneneldan/TinyStories",
+    "yurun-chen/EgoUseBench",
+    "yypx123/RealMobility-117K"
    ]
   }
  ]

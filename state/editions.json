@@ -1,5 +1,15 @@
 [
  {
+  "items": 23,
+  "sources": 12,
+  "picks": 4,
+  "unavailable": 1,
+  "unenriched": 0,
+  "considered": 149,
+  "date": "2026-11-30",
+  "teaser": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model"
+ },
+ {
   "items": 6,
   "sources": 12,
   "picks": 0,
