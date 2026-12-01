@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-01",
-   "recorded_at": "2026-11-01T14:04:12Z",
-   "identities": [
-    "Arjun-Ingole/hop",
-    "BookracyFOS/bookracy",
-    "BryceYuuu/RUN",
-    "D3voz/openjutsu",
-    "Djihads80/Eglantine",
-    "Fractal-Compute-Orchestrations/.github",
-    "HRuiCcc/RuiC-PoseAtlas",
-    "Motionsites-AI/claude-skill",
-    "OpenBMB/MiniCPM-OCR",
-    "andyhuo520/digital-human-koubo",
-    "anhao/ai-pose-gallery-zh",
-    "aschmelyun/print-my-profile-pic",
-    "benderandrew069/deepseek-api-pricing-2026",
-    "deepopen-com/deepopen-3d-webs",
-    "deepseek-ai/dsh-superagent-prototype",
-    "elvarofficial/teardown",
-    "haydenschmitty/floorplan",
-    "heydamir/unslop",
-    "jacke-pp/open-yoki",
-    "jackwener/DSH-Android",
-    "kargulstudio/calender-app-design",
-    "kevinraymond/florilegium",
-    "lexifina/global-law",
-    "paipiange/nvzhuang",
-    "patch-gg/pixelfx",
-    "physicsdolphin/nv-uefi-unlocker",
-    "smithjohn78390/tongjiang-lab",
-    "valentderah/totk-pc-recomp",
-    "wangzan101/Mika",
-    "yaojingang/GEOInflow"
-   ]
-  },
-  {
    "date": "2026-11-02",
    "recorded_at": "2026-11-02T14:08:42Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "riveran0226/windows-explorer-blur-mica",
     "sol1560/Captae",
     "trustno1-coder/VIctory-NVIDIA"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "recorded_at": "2026-12-01T14:06:22Z",
+   "identities": [
+    "Ash793318/windows-hardware-monitor",
+    "Delta-0126/unity-game-modding-framework",
+    "DoubleGhosty/cool_fox",
+    "Forge2104/subnautica-multiplayer-mod",
+    "Ivory-73/cyberpunk-2077-modding-framework",
+    "Kite725/doom-engine-windows",
+    "Leaf82770/windows-mica-backdrop-customizer",
+    "Loris-593/notebook-fan-control-windows",
+    "Nwflower/Reims-Go",
+    "Quill400/windows-image-viewer",
+    "QuixiAI/nvdriver",
+    "Red2076-arch/waifu2x-image-upscaler-windows",
+    "Reukix/Reloc",
+    "Willow-01409/windows-handheld-gaming-companion",
+    "alesha-pro/llm.asm",
+    "beautifulrem/tdl-next",
+    "elkar116/windows-gamepad-xinput-emulator",
+    "gary23w/f-ck_data_brokers",
+    "hollow-445/windows-keyboard-manager",
+    "leaf7684/windows-modern-media-player",
+    "lsernau/grh-lean",
+    "mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "nexu-io/opengame",
+    "nocta1554/windows-video-downloader-gui",
+    "quartzdev666/windows-pdf-editor",
+    "readmet3xt-lab/foxhound",
+    "riveran0226/windows-explorer-blur-mica",
+    "sol1560/Captae",
+    "trustno1-coder/VIctory-NVIDIA",
+    "wispbyte-28/mesh-network-vpn-windows"
    ]
   }
  ]
