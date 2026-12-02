@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-02",
-   "recorded_at": "2026-11-02T14:08:42Z",
-   "identities": [
-    "Arjun-Ingole/hop",
-    "BryceYuuu/RUN",
-    "Djihads80/Eglantine",
-    "HRuiCcc/RuiC-PoseAtlas",
-    "NiazMorshed2007/reanimate",
-    "OpenBMB/MiniCPM-OCR",
-    "Verlintas/NOIR",
-    "anhao/ai-pose-gallery-zh",
-    "aschmelyun/print-my-profile-pic",
-    "benderandrew069/deepseek-api-pricing-2026",
-    "caru-ini/stack-diagram",
-    "deepseek-ai/dsh-superagent-prototype",
-    "elvarofficial/teardown",
-    "haydenschmitty/floorplan",
-    "heydamir/unslop",
-    "hyz317/HairDeck",
-    "jacke-pp/open-yoki",
-    "jackwener/DSH-Android",
-    "joeblau/subvox",
-    "kevinraymond/florilegium",
-    "lexifina/global-law",
-    "modelflare-ai/AnyModelBot",
-    "paipiange/nvzhuang",
-    "patch-gg/pixelfx",
-    "ramenvr/autopilot",
-    "sleepy-zone/ai-ref-library-cn",
-    "smithjohn78390/tongjiang-lab",
-    "storytold/craft-anything",
-    "valentderah/totk-pc-recomp",
-    "wangzan101/Mika"
-   ]
-  },
-  {
    "date": "2026-11-03",
    "recorded_at": "2026-11-03T14:05:26Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "sol1560/Captae",
     "trustno1-coder/VIctory-NVIDIA",
     "wispbyte-28/mesh-network-vpn-windows"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "recorded_at": "2026-12-02T14:06:21Z",
+   "identities": [
+    "0x1A6C1A9Y/focus-clock",
+    "AttilaHuff/roblox-executor-x64",
+    "DimitriFourny/fast-decomp",
+    "DoubleGhosty/cool_fox",
+    "EchoStretch/kstuff-ng",
+    "Fanch-hui/agy-lab",
+    "HSgod/ps5-fpsunlocker-gta6",
+    "Nwflower/Reims-Go",
+    "QuixiAI/nvdriver",
+    "Robbyant/lingbot-map-v2",
+    "Root0ne/gguf-radar",
+    "Wangdev0/ebti",
+    "ZiZc3/VI-Patch",
+    "antfu/img-auto-parallax",
+    "beautifulrem/tdl-next",
+    "dazacode/vilauncher",
+    "douglas3554/uniswap-v4-mev-bot",
+    "egretprairie62787/solana-bot-cli",
+    "eikkapine/jaxe",
+    "gary23w/f-ck_data_brokers",
+    "gokayfem/glsl-studies",
+    "lobomfz/VIctory-xmem",
+    "oatraven/pro-tools-audio-x64",
+    "paipiange/uncensored-nsfw-ai-zh",
+    "readmet3xt-lab/foxhound",
+    "sherwinvishesh/clara",
+    "sol1560/Captae",
+    "stonemillkeystone33/nsp-box-emulator-x64",
+    "tantivyassembly/american-truck-simulator-companion-x64",
+    "wespreadjam/openaeo"
    ]
   }
  ]
