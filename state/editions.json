@@ -1,5 +1,15 @@
 [
  {
+  "items": 17,
+  "sources": 12,
+  "picks": 3,
+  "unavailable": 2,
+  "unenriched": 0,
+  "considered": 152,
+  "date": "2026-12-03",
+  "teaser": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter"
+ },
+ {
   "items": 15,
   "sources": 12,
   "picks": 3,
