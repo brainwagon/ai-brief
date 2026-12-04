@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-11-04",
-   "recorded_at": "2026-11-04T14:05:31Z",
-   "identities": [
-    "CohereLabs/10-2026-qwen-investigation-traces",
-    "HuggingFaceBio/FineDNA",
-    "ILSVRC/imagenet-1k",
-    "Manusagents/GPT-5.5-Gemini-3.1-Pro-Grok-4-Claude-Fable-5-Mythos-5-Qwen-3.7-Max-and-more-Distillation-Dataset",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "PentesterFlow/OffsecCyber",
-    "Reizxn/HolyCyber",
-    "TacVerse/TacVerse",
-    "TheAgenticDataCompany/open-yap-1k",
-    "Vyber07/cyber-security",
-    "XiaomiMiMo/MiMo-V2.6-RL-oss",
-    "bitmanagerai-speech-lab/darbuka_arabic_tts_dataset",
-    "bones-studio/seed",
-    "ccore/ThreeJS-3D-Scenes",
-    "codepawl/simready-glb",
-    "datasocial/tiktok-5.6B-videos",
-    "fddemarco/pushshift-reddit-comments",
-    "gaia-benchmark/GAIA",
-    "ibm-granite/ChartNet",
-    "lerobot/FineART",
-    "nvidia/Granary-v2",
-    "nvidia/Open-SWE-Traces",
-    "nvidia/PhysicalAI-Autonomous-Vehicles",
-    "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
-    "nvidia/simready-assets",
-    "nvidia/simready-central-library",
-    "open-index/hacker-news",
-    "scenario-labs/3d-collection",
-    "secemp9/arxiv-complete",
-    "venvoo/china-a-share-l2-level2-limit-order-book-tick-data"
-   ]
-  },
-  {
    "date": "2026-11-05",
    "recorded_at": "2026-11-05T14:09:10Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "nvidia/USDCraft-Daily-10K",
     "nvidia/simready-assets",
     "poseljacob/tweet-human-vs-ai-v5"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "recorded_at": "2026-12-04T14:01:44Z",
+   "identities": [
+    "Angais/pixel-art-atlas-1.4m",
+    "ArnieRamesh/CounterStrike-Dataset",
+    "HuggingFaceFW/fineweb",
+    "ILSVRC/imagenet-1k",
+    "Inception3D/HABI-12K",
+    "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+    "Lego-X/UXInteract",
+    "LiquidAI/audio-fc",
+    "LumineResearch/Lumine2-data",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "PrevisWorld/PrevisWorld",
+    "Quran-Lab/quran-tajweed-phonetics",
+    "RPGForgeAI/librivox-character-voices",
+    "SeerRay-Lab/TAE-Bench",
+    "Vinyeh/AutoOntologyBench",
+    "Vyber07/cyber-security",
+    "bones-studio/seed",
+    "ccore/ThreeJS-3D-Scenes-v2",
+    "codepawl/kicad-3d-glb",
+    "facedev0/cs2-chat-toxicity-5m",
+    "gaia-benchmark/GAIA",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraTerminal",
+    "liumindmind/Fable-Kawaii-3D-ThreeJS",
+    "nvidia/PhysicalAI-Autonomous-Vehicles",
+    "nvidia/USDCraft-10K",
+    "nvidia/USDCraft-Daily-10K",
+    "nvidia/simready-assets",
+    "poseljacob/tweet-human-vs-ai-v5",
+    "reflection/iris-safety-evals"
    ]
   }
  ]
