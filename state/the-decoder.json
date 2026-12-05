@@ -2,22 +2,6 @@
  "source": "the-decoder",
  "snapshots": [
   {
-   "date": "2026-11-05",
-   "recorded_at": "2026-11-05T14:09:10Z",
-   "identities": [
-    "https://the-decoder.com/?p=42243",
-    "https://the-decoder.com/?p=42380",
-    "https://the-decoder.com/?p=42386",
-    "https://the-decoder.com/?p=42387",
-    "https://the-decoder.com/?p=42395",
-    "https://the-decoder.com/?p=42400",
-    "https://the-decoder.com/?p=42404",
-    "https://the-decoder.com/?p=42414",
-    "https://the-decoder.com/?p=42418",
-    "https://the-decoder.com/?p=42419"
-   ]
-  },
-  {
    "date": "2026-11-06",
    "recorded_at": "2026-11-06T14:11:39Z",
    "identities": [
@@ -479,6 +463,22 @@
     "https://the-decoder.com/?p=43638",
     "https://the-decoder.com/?p=43639",
     "https://the-decoder.com/?p=43647"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T14:10:33Z",
+   "identities": [
+    "https://the-decoder.com/?p=43523",
+    "https://the-decoder.com/?p=43626",
+    "https://the-decoder.com/?p=43663",
+    "https://the-decoder.com/?p=43674",
+    "https://the-decoder.com/?p=43680",
+    "https://the-decoder.com/?p=43684",
+    "https://the-decoder.com/?p=43689",
+    "https://the-decoder.com/?p=43699",
+    "https://the-decoder.com/?p=43713",
+    "https://the-decoder.com/?p=43724"
    ]
   }
  ]

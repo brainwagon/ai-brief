@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-05",
-   "recorded_at": "2026-11-05T14:09:10Z",
-   "identities": [
-    "Arjun-Ingole/hop",
-    "AssassinCreator/steam-stash-value-report-card",
-    "Balanov/uncut",
-    "Gezine/CivSwitch",
-    "KKKKhazix/agent-autoloop",
-    "Minglink/dsh-jailbreak-workflow",
-    "Minireel/HGhub",
-    "N1nEmAn/sapper-v2",
-    "UncensoredLabs/uncensored-ai-api",
-    "Verlintas/NOIR",
-    "alchaincyf/huashu-bird-sticker",
-    "andrew-babo/muse4ai",
-    "anthropics/FlashProve",
-    "arpanjot-coding/AVault",
-    "brightsongwrath/personal-data-deletor-osint",
-    "caru-ini/stack-diagram",
-    "deepseek-ai/dsh-superagent-prototype",
-    "elvarofficial/teardown",
-    "govijr/terminal-mac",
-    "joeblau/subvox",
-    "jyotipmahes/ML-Interview-Prep",
-    "kevinraymond/florilegium",
-    "mromidev/claude-animated-shorts",
-    "patch-gg/pixelfx",
-    "ramenvr/autopilot",
-    "s1dashu/quiet-md",
-    "storytold/craft-anything",
-    "worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto",
-    "wquguru/cicada",
-    "zortos293/Lichii"
-   ]
-  },
-  {
    "date": "2026-11-06",
    "recorded_at": "2026-11-06T14:11:39Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "tshadofr/Leila",
     "wespreadjam/openaeo",
     "wrong-nebula/forma"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "recorded_at": "2026-12-05T14:10:33Z",
+   "identities": [
+    "3kh0/portal-2",
+    "Danil0v3s/ui-catalogue",
+    "DimitriFourny/vibeOS",
+    "EchoStretch/kstuff-ng",
+    "Futureppo/fuck_baidunetdisk",
+    "GTA-Vl-Port-PC/.github",
+    "JamesDimachkie/make-the-film",
+    "Lilpez/LPZ-Framegen",
+    "LumineResearch/Lumine2",
+    "MiniMax-AI/MiniMax-M4",
+    "NebuSec/ArtexPot",
+    "RX-003/g1-multiline-research",
+    "Swordpdf/ps5-mvfg",
+    "VRonGitHub/RustCord",
+    "Wangdev0/ebti",
+    "antfu/img-auto-parallax",
+    "finiteloop/truss",
+    "luka0x12/Lyra",
+    "mocasus/unprompted",
+    "mxhm11cr/WSM",
+    "okimesem1983/blender-ai-mcp-addon",
+    "openai/mcpfs",
+    "paipiange/uncensored-nsfw-ai-zh",
+    "rinbayconra1977/mit-institute-free-ai-api",
+    "sarvarbekabdupattoyev/dictator-win",
+    "seeARMS/keystone",
+    "sfumato-ai/tela",
+    "wespreadjam/openaeo",
+    "wrong-nebula/forma",
+    "xuliang2024/wechat-notify-agent"
    ]
   }
  ]
