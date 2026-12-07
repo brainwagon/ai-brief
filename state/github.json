@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-07",
-   "recorded_at": "2026-11-07T14:09:44Z",
-   "identities": [
-    "AssassinCreator/steam-stash-value-report-card",
-    "CzJam/gjgjxweb",
-    "Gezine/CivSwitch",
-    "JenkinWoo/sheeridVerify",
-    "KKKKhazix/agent-autoloop",
-    "Leviidev/Henge",
-    "Minglink/dsh-jailbreak-workflow",
-    "Minireel/HGhub",
-    "NotRexed/Hookshot",
-    "Sandflow-ai/sand3d",
-    "WoYun520/gif-factory",
-    "caru-ini/stack-diagram",
-    "chadyi/StudyOnTV",
-    "drakolordx7/switch2-recomp",
-    "egoist/mygo-music",
-    "govijr/terminal-mac",
-    "kevintngo/looseleaf",
-    "libracoder/kiri",
-    "livliv-dev/player",
-    "majorminorlabs/hermes-voice",
-    "mhfed/vn-law-check",
-    "mmdoctor/google-pro-helper",
-    "mromidev/claude-animated-shorts",
-    "s1dashu/quiet-md",
-    "sarpstar/cinecode",
-    "sostenesfreitas/ocarina-recomp",
-    "voyager-so/vork",
-    "worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto",
-    "wquguru/cicada",
-    "zeekk0/OpenAmika"
-   ]
-  },
-  {
    "date": "2026-11-08",
    "recorded_at": "2026-11-08T14:07:41Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "wrong-nebula/forma",
     "xikhar/pixelcore",
     "xuliang2024/wechat-notify-agent"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "recorded_at": "2026-12-07T14:05:29Z",
+   "identities": [
+    "BilibiliSponsorBlock/plugin",
+    "DimitriFourny/vibeOS",
+    "EL4CTEO/rust-blender-mcp",
+    "HKUDS/Game-Anything",
+    "Kenzamn/lily",
+    "MiniMax-AI/MFlashKV",
+    "MiniMax-AI/MiniMax-M4",
+    "PIE-xu/WCDuoGlass",
+    "RX-003/g1-multiline-research",
+    "VRonGitHub/RustCord",
+    "atomsprout/vphone-windows",
+    "coytx/gora",
+    "datawhalechina/how-agentic",
+    "google-deepmind/formal-papers",
+    "huladabang/luci-theme-maofan",
+    "l0K1ngg/how-to-train-your-gpt-zh",
+    "larpcity/larp",
+    "luka0x12/Lyra",
+    "mxhm11cr/WSM",
+    "nvdriver/nvdriver-windows",
+    "okimesem1983/blender-ai-mcp-addon",
+    "openai/mcpfs",
+    "paipiange/uncensored-nsfw-ai-zh",
+    "sarvarbekabdupattoyev/dictator-win",
+    "seeARMS/keystone",
+    "sidharthrajaram/walle",
+    "vercel-labs/tui",
+    "viante-ai/free-face-recognition",
+    "wrong-nebula/sculta",
+    "xikhar/pixelcore"
    ]
   }
  ]
