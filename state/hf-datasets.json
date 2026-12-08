@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-11-08",
-   "recorded_at": "2026-11-08T14:07:41Z",
-   "identities": [
-    "Angais/pixel-art-atlas-1.4m",
-    "Axion1-0/axion-training-data",
-    "HuggingFaceBio/FineDNA",
-    "Lichess/chess-position-evaluations",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "NousResearch/Propaganda_Eval",
-    "NousResearch/arete-data-pairs",
-    "PentesterFlow/OffsecCyber",
-    "Sandflow/sand3d-objaverse",
-    "TacVerse/TacVerse",
-    "TheAgenticDataCompany/open-yap-1k",
-    "Vyber07/cyber-security",
-    "bitmanagerai-speech-lab/darbuka_arabic_tts_dataset",
-    "bones-studio/seed",
-    "bumbuboon/llm-course-final-2026",
-    "ccore/ThreeJS-3D-GLB-Assets",
-    "ccore/ThreeJS-3D-Scenes",
-    "codepawl/abo-glb",
-    "codepawl/plateau-city-glb",
-    "codepawl/scanned-objects-glb",
-    "codepawl/simready-glb",
-    "nvidia/Granary-v2",
-    "nvidia/PhysicalAI-Autonomous-Vehicles",
-    "nvidia/RFD4-Proteina",
-    "nvidia/simready-assets",
-    "open-index/hacker-news",
-    "scenario-labs/3d-collection",
-    "speechcolab/gigaspeech3",
-    "tencent/TailorRig",
-    "venvoo/china-a-share-l2-level2-limit-order-book-tick-data"
-   ]
-  },
-  {
    "date": "2026-11-09",
    "recorded_at": "2026-11-09T14:06:52Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "poseljacob/tweet-human-vs-ai-v5",
     "swunicorn/ugc-script-arena-v1",
     "zai-org/LongAlign-10k"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "recorded_at": "2026-12-08T14:01:06Z",
+   "identities": [
+    "Angais/pixel-art-atlas-1.4m",
+    "ArnieRamesh/CounterStrike-Dataset",
+    "Einsia/InsightPro",
+    "HuggingFaceFW/fineweb",
+    "ILSVRC/imagenet-1k",
+    "LiquidAI/audio-fc",
+    "LumineResearch/Lumine2-data",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "PrevisWorld/PrevisWorld",
+    "RPGForgeAI/librivox-character-voices",
+    "Rapidata/llm-to-animation-human-feedback-benchmark",
+    "SeerRay-Lab/TAE-Bench",
+    "TheAgenticDataCompany/open-yap-1k",
+    "Vinyeh/AutoOntologyBench",
+    "Vyber07/cyber-security",
+    "ZijunCui/IsaacWave",
+    "actava/verticalexploit",
+    "avbiswas/gta-6-driving-84K",
+    "bones-studio/seed",
+    "bosonai/Higgs-Multilingual-Eval",
+    "ccore/ThreeJS-3D-Scenes-v2",
+    "commoncrawl/atlantic-cc-v1.0",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraTerminal",
+    "liumindmind/Fable-Kawaii-3D-ThreeJS",
+    "nvidia/PhysicalAI-Autonomous-Vehicles",
+    "nvidia/USDCraft-Daily-10K",
+    "nvidia/simready-assets",
+    "poseljacob/tweet-human-vs-ai-v5",
+    "swunicorn/ugc-script-arena-v1"
    ]
   }
  ]
