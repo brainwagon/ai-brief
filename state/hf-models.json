@@ -2,42 +2,6 @@
  "source": "hf-models",
  "snapshots": [
   {
-   "date": "2026-11-09",
-   "recorded_at": "2026-11-09T14:06:52Z",
-   "identities": [
-    "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
-    "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-    "FusionCow/Sulphur-3",
-    "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
-    "Lightricks/LTX-2.5",
-    "LiquidAI/LFM3-1.7B",
-    "NousResearch/Arete-27B",
-    "Pika-Labs/Pika-H3-Flex",
-    "PrunaAI/P-H3-Image",
-    "PrunaAI/P-H3-Image-Comfy",
-    "Qwen/Qwen3.8-27B",
-    "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
-    "Scantist/GLM-5.3-SLIM-GGUF",
-    "Viggle/Viggle-Remake",
-    "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
-    "autotrust/Qwen3.8-Flash-Next-E384-FP4-V2",
-    "baidu/ERNIE-5.5-Flash-Base",
-    "black-forest-labs/flux-3-image-klein-comfy",
-    "ccore/Qwen3.5-4B-3D-Coder",
-    "ccore/Qwen3.5-4B-GLB-3D-Coder",
-    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "facebook/sam3",
-    "moonshotai/Kimi-K3.1-Pro",
-    "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
-    "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-    "ricursiveAI/Ripple-65B-Preview",
-    "speridlabs/idol",
-    "unsloth/Qwen3.8-Flash-Next-GGUF",
-    "webAI-Official/TwIL-8B",
-    "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic"
-   ]
-  },
-  {
    "date": "2026-11-10",
    "recorded_at": "2026-11-10T14:08:42Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "strata-engine/Qwen4-35B-A3B-Strata",
     "thinkingmachines/Inkling-2-Mini",
     "unsloth/Qwen4-35B-A3B-GGUF"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "recorded_at": "2026-12-09T15:59:39Z",
+   "identities": [
+    "Amazon-FMR/Ergo",
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "CohereLabs/cohere-transcribe-2.0",
+    "CohereLabs/cohere-transcribe-2.0-nano",
+    "GensPI/Vidu-S3",
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "Lightricks/LTX-2.5",
+    "LumineResearch/Lumine2",
+    "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+    "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+    "PaddlePaddle/PaddleOCR-VL-1.8",
+    "Qwen/Qwen4-35B-A3B",
+    "Qwen/Qwen4-35B-A3B-FP8",
+    "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "SyzygyResearch/Majorana-1",
+    "baidu/Unlimited-SVG",
+    "black-forest-labs/flung-8b",
+    "google/cellgemma-e4b",
+    "google/medgemma-2-26B-A4B-it",
+    "google/medgemma-2-E4B-it",
+    "ibm-granite/granite-docling-v2-2b",
+    "kandinskylab/Kandinsky-ImageSR-2.0",
+    "openbmb/MiniCPM5-15B-A2.5B",
+    "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+    "sliderforthewin/Looped-Qwen4-35B-A3B",
+    "strata-engine/Qwen4-35B-A3B-Strata",
+    "thinkingmachines/Inkling-2-Mini",
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "weightspacelabs/theta-3B"
    ]
   }
  ]

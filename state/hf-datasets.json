@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-11-09",
-   "recorded_at": "2026-11-09T14:06:52Z",
-   "identities": [
-    "Angais/pixel-art-atlas-1.4m",
-    "Axion1-0/axion-training-data",
-    "HuggingFaceBio/FineDNA",
-    "Lichess/chess-position-evaluations",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "NousResearch/Propaganda_Eval",
-    "NousResearch/arete-data-pairs",
-    "PentesterFlow/OffsecCyber",
-    "Sandflow/sand3d-objaverse",
-    "TacVerse/TacVerse",
-    "TheAgenticDataCompany/open-yap-1k",
-    "Vyber07/cyber-security",
-    "bones-studio/seed",
-    "bumbuboon/llm-course-final-2026",
-    "ccore/ThreeJS-3D-GLB-Assets",
-    "ccore/ThreeJS-3D-Scenes",
-    "codepawl/abo-glb",
-    "codepawl/asset-index",
-    "codepawl/plateau-city-glb",
-    "codepawl/scanned-objects-glb",
-    "codepawl/simready-glb",
-    "israellaguan/codex-tool-use-trajectories",
-    "nvidia/PhysicalAI-Autonomous-Vehicles",
-    "nvidia/RFD4-Proteina",
-    "nvidia/simready-assets",
-    "open-index/hacker-news",
-    "scenario-labs/3d-collection",
-    "speechcolab/gigaspeech3",
-    "tencent/TailorRig",
-    "venvoo/china-a-share-l2-level2-limit-order-book-tick-data"
-   ]
-  },
-  {
    "date": "2026-11-10",
    "recorded_at": "2026-11-10T14:08:42Z",
    "identities": [
@@ -1079,6 +1043,42 @@
     "nvidia/simready-assets",
     "poseljacob/tweet-human-vs-ai-v5",
     "swunicorn/ugc-script-arena-v1"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "recorded_at": "2026-12-09T15:59:39Z",
+   "identities": [
+    "ACERobotics/Kairos-Data",
+    "AmphionLive/EmiliaDuplex",
+    "Angais/pixel-art-atlas-1.4m",
+    "ArnieRamesh/CounterStrike-Dataset",
+    "HuggingFaceFW/fineweb",
+    "ILSVRC/imagenet-1k",
+    "LiquidAI/audio-fc",
+    "LumineResearch/Lumine2-data",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "PrevisWorld/PrevisWorld",
+    "RPGForgeAI/librivox-character-voices",
+    "TheAgenticDataCompany/open-yap-1k",
+    "Vinyeh/AutoOntologyBench",
+    "Vyber07/cyber-security",
+    "actava/verticalexploit",
+    "avbiswas/gta-6-driving-84K",
+    "bosonai/Higgs-Multilingual-Eval",
+    "commoncrawl/atlantic-cc-v1.0",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraTerminal",
+    "liumindmind/Fable-Kawaii-3D-ThreeJS",
+    "markov-ai/cad-1000-hours",
+    "nex-agi/Nex-N3-266B-Base-PretrainData",
+    "nvidia/PhysicalAI-Autonomous-Vehicles",
+    "nvidia/USDCraft-Daily-10K",
+    "nvidia/simready-assets",
+    "poseljacob/tweet-human-vs-ai-v5",
+    "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+    "swunicorn/ugc-script-arena-v1",
+    "weightspacelabs/theta-embeddings"
    ]
   }
  ]
