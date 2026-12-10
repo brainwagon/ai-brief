@@ -5,6 +5,16 @@
   "picks": 4,
   "unavailable": 1,
   "unenriched": 0,
+  "considered": 152,
+  "date": "2026-12-10",
+  "teaser": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
+ },
+ {
+  "items": 25,
+  "sources": 12,
+  "picks": 4,
+  "unavailable": 1,
+  "unenriched": 0,
   "considered": 167,
   "date": "2026-12-09",
   "teaser": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model"
