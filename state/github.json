@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-13",
-   "recorded_at": "2026-11-13T14:08:02Z",
-   "identities": [
-    "21stware/bowel",
-    "AIRzZ90/study-materials-fork",
-    "Dodaios/ste80-humanizer",
-    "FrigadeHQ/yogurt",
-    "Goblinmine/homelab-diagram",
-    "Goldoire/fefw-recomp",
-    "HolyArrs/HolyArrs",
-    "HybridRobotics/supermimic",
-    "JDhruv14/line-art-animation",
-    "Kianuni/Erosion-CN",
-    "LNPANDY/HGhub-MacOS-iOS-Version",
-    "Robbyant/lingbot-touch",
-    "Th0rgal/satmux",
-    "TooonyChen/finallyshell",
-    "adriadam10/mkw-recomp",
-    "agentes-chat/agentes-chat",
-    "alexeyw/lot-map",
-    "apex-compute/ANR",
-    "dabingfy-dot/solo-to-team-skills",
-    "forcequitOS/worse_query",
-    "huamidev/GestaltX",
-    "imxieyi/Kernarium",
-    "jhaizhou-ops/S2Arm",
-    "kolbicz/WQFiles",
-    "luobinger/PerkRadar",
-    "lxe/phoneuse",
-    "paulirish/chrome-capture",
-    "serveroshq/panel",
-    "tangerineturtle1/NX2navi",
-    "yetone/rewind-for-x"
-   ]
-  },
-  {
    "date": "2026-11-14",
    "recorded_at": "2026-11-14T14:01:45Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "skuza-oss/vodka",
     "tiann/iDroid",
     "warpdotdev/open-factory-spec"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "recorded_at": "2026-12-13T14:10:07Z",
+   "identities": [
+    "51bodila/all-uncensored-ai",
+    "51bodila/awesome-chatgpt-trading",
+    "51bodila/quant-trading-math",
+    "ACE-Music/ACE-Music-V1-Flash",
+    "DominikScholz/walzer",
+    "Jaksenc/icon-design",
+    "Misakago/langcore-live2d-studio",
+    "QwenLM/Qwen-SVG",
+    "RitOnchain/awesome-claude-trading",
+    "RitOnchain/awesome-free-ai-apis",
+    "Rover1218/PixelPerch",
+    "anomalyco/blood",
+    "anomalyco/tear",
+    "anshpay/simbox",
+    "bigedpauprof1983/commonvault",
+    "bunnymarcus/nano-banana-3-api",
+    "erick-hj010/vpngate-auto-sub",
+    "erkamyaman/sleepytoken",
+    "facebookresearch/universal-brain",
+    "liebridunin1973/meshmuse",
+    "maobao-ai/banana3-25d-parallax",
+    "onuncapca1973/patchmind-free-api-for-blender",
+    "papapitufo/atlas",
+    "petergpt/cpp-3d-styles",
+    "righrasliastif1987/quadsmith",
+    "sai2fast/zword",
+    "shengshu-ai/Vidu-S3",
+    "tiann/iDroid",
+    "warpdotdev/open-factory-spec",
+    "weightspacelabs/theta"
    ]
   }
  ]
