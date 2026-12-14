@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-14",
-   "recorded_at": "2026-11-14T14:01:45Z",
-   "identities": [
-    "AIRzZ90/study-materials-fork",
-    "DevedevT/FFmpeg-GUI-Editor-Windows",
-    "Dodaios/ste80-humanizer",
-    "FrigadeHQ/yogurt",
-    "HolyArrs/HolyArrs",
-    "HybridRobotics/supermimic",
-    "JDhruv14/line-art-animation",
-    "Kianuni/Erosion-CN",
-    "Robbyant/lingbot-touch",
-    "TomyJan/SnowLuma",
-    "adriadam10/mkw-recomp",
-    "agentes-chat/agentes-chat",
-    "alexeyw/lot-map",
-    "apex-compute/ANR",
-    "deepseek-ai/chat-demo",
-    "duwqijlk/muse-protocol",
-    "failsafe-security/artex",
-    "faizfahmi77/ScanDot",
-    "forcequitOS/worse_query",
-    "huamidev/GestaltX",
-    "jhaizhou-ops/S2Arm",
-    "kolbicz/WQFiles",
-    "linknimiball1974/ai-texture-forge",
-    "luobinger/PerkRadar",
-    "makepad/relax",
-    "opencoredev/islandcn",
-    "paulirish/chrome-capture",
-    "rivet-dev/open-orange",
-    "serveroshq/panel",
-    "yetone/rewind-for-x"
-   ]
-  },
-  {
    "date": "2026-11-15",
    "recorded_at": "2026-11-15T18:02:04Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "tiann/iDroid",
     "warpdotdev/open-factory-spec",
     "weightspacelabs/theta"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "recorded_at": "2026-12-14T14:09:26Z",
+   "identities": [
+    "51bodila/all-uncensored-ai",
+    "51bodila/awesome-chatgpt-trading",
+    "51bodila/quant-trading-math",
+    "ACE-Music/ACE-Music-V1-Flash",
+    "Jaksenc/icon-design",
+    "Misakago/langcore-live2d-studio",
+    "O2eg/prompt-and-agent-engineering",
+    "QwenLM/Qwen-SVG",
+    "RitOnchain/awesome-claude-trading",
+    "RitOnchain/awesome-free-ai-apis",
+    "ShintoKosei/Opusetta",
+    "anomalyco/blood",
+    "anomalyco/tear",
+    "anshpay/simbox",
+    "bunnymarcus/nano-banana-3-api",
+    "erick-hj010/vpngate-auto-sub",
+    "erkamyaman/sleepytoken",
+    "facebookresearch/universal-brain",
+    "hejingzhouai/geminidock",
+    "huami1314/Facet",
+    "lostfnm/hotd0g",
+    "lovisdotio/cloud-lab",
+    "maobao-ai/banana3-25d-parallax",
+    "mikutyan4/P-Accept",
+    "petergpt/cpp-3d-styles",
+    "seek0999v2/Polaris",
+    "tiann/iDroid",
+    "warpdotdev/open-factory-spec",
+    "weightspacelabs/theta",
+    "zhenbai123/GPT-code-video-skills"
    ]
   }
  ]
