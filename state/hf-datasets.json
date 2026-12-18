@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-11-18",
-   "recorded_at": "2026-11-18T14:06:08Z",
-   "identities": [
-    "AJ-Gonzalez/qwen4-max-reasoning-250x",
-    "Angais/pixel-art-atlas-1.4m",
-    "HubLabs/HubEgo-100K",
-    "HuggingFaceFW/fineweb",
-    "HuggingFaceFW/fineweb-edu",
-    "ILSVRC/imagenet-1k",
-    "Idavidrein/gpqa",
-    "KORMo-VL/EVIDENT",
-    "KORMo-VL/Ko-MultimodalMind2Web",
-    "KORMo-VL/Ko-Online-Mind2Web",
-    "KORMo-VL/Ko-Screenspot",
-    "LiquidAI/structured-extraction",
-    "PentesterFlow/OffsecCyber",
-    "TheAgenticDataCompany/open-yap-1k",
-    "Trelis/duplex-pre-training-yodas3-mimi",
-    "Vyber07/cyber-security",
-    "WNT3D/Ultimate-Offensive-Red-Team",
-    "bones-studio/seed",
-    "ccore/ThreeJS-3D-Scenes",
-    "codepawl/abo-glb",
-    "google/multimodal-knowledge-agent",
-    "google/physical-engineerings-last-exam",
-    "laion/laion-audio-xl",
-    "llamaindex/ParseBench-2",
-    "nvidia/PhysicalAI-Human-1M-100K",
-    "nvidia/USDCraft-10K",
-    "nvidia/simready-assets",
-    "scenario-labs/3d-collection",
-    "tencent/TailorRig",
-    "wikimedia/wikipedia"
-   ]
-  },
-  {
    "date": "2026-11-19",
    "recorded_at": "2026-11-19T14:04:47Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "nvidia/simready-assets",
     "r3nzsec/air-ds-2026-001-artex-mizan-chain",
     "wikimedia/wikipedia"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "recorded_at": "2026-12-18T14:01:55Z",
+   "identities": [
+    "AgentCyberRange/WebExploitBench-v1.2",
+    "AmphionLive/EmiliaDuplex",
+    "ArnieRamesh/CounterStrike-Dataset",
+    "DSFFGFG456/fable-5-coding-and-debugging-traces",
+    "HuggingFaceFW/fineweb",
+    "LumineResearch/Lumine2-data",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "RPGForgeAI/librivox-character-voices",
+    "SALT-NLP/SWE-chat",
+    "Spawning/PD12M",
+    "TheAgenticDataCompany/open-yap-1k",
+    "Vyber07/cyber-security",
+    "WhitzardAgent/CyberSecurity-1M",
+    "austin-starks/nexustrade-aurora-executor-v1",
+    "baselabs/nibbling-environments",
+    "biglam/historical-newspaper-photographs",
+    "commoncrawl/atlantic-cc-v1.0",
+    "ernie-research/Unlimited-SVG-Bench",
+    "gaia-benchmark/GAIA",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraCyber",
+    "harness-hub/UltraTerminal",
+    "liumindmind/Fable-Kawaii-3D-ThreeJS",
+    "markov-ai/cad-1000-hours",
+    "microsoft/Dayhoff",
+    "nvidia/Nemotron-Personas-Malaysia",
+    "nvidia/PhysicalAI-Autonomous-Vehicles",
+    "nvidia/USDCraft-Daily-10K",
+    "nvidia/simready-assets",
+    "r3nzsec/air-ds-2026-001-artex-mizan-chain"
    ]
   }
  ]
