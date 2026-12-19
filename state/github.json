@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-19",
-   "recorded_at": "2026-11-19T14:04:47Z",
-   "identities": [
-    "CzzzzzzJ/mdldm-maitian",
-    "Hut-hzf/ung220z-tool",
-    "TurtleReside/Gemini-Config-Checker-",
-    "WerewolfEmuHub/Gemini-Config-Checker-",
-    "WindGatorRise37/Gemini-Config-Checker-",
-    "WindowStaffGate11/Gemini-Config-Checker-",
-    "WyrmClimberManacle/Gemini-Config-Checker-",
-    "YellowLaborerMarket/Gemini-Config-Checker-",
-    "boringmarketer/boring-marketing-skills",
-    "chuanqisun/spaceship",
-    "duwqijlk/muse-protocol",
-    "erkamyaman/rust-anything",
-    "faizwashere/ScanDot",
-    "gylive/google-ultra",
-    "haziqahmedqasmi/PeakCut",
-    "joshpuckett/allo",
-    "krisgfx9/Wireless-Device-Battery-Monitor",
-    "mit-han-lab/pear",
-    "n4ze3m/tiny-voca",
-    "nilbuild/stick-scene",
-    "opencoredev/islandcn",
-    "pixl27/ProjectReLink",
-    "quer3q/kraken-mount",
-    "siliconjungle/shapeshift-labs-ink-studio",
-    "sybil-solutions/inference-optimisation-skill",
-    "weightcashiercupola/Gemini-Config-Checker-",
-    "weldbladesmithwharf/Gemini-Config-Checker-",
-    "ybblab/Jiumi",
-    "yetanotherbrowser/yab",
-    "zephyr4123/snug"
-   ]
-  },
-  {
    "date": "2026-11-20",
    "recorded_at": "2026-11-20T14:09:04Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "xzx34/PaperDraw",
     "yushu-ing/MacOverseas",
     "zhenbai123/GPT-code-video-skills"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "recorded_at": "2026-12-19T14:07:04Z",
+   "identities": [
+    "51bodila/101-percent-of-astra-6.3",
+    "A7s-AI/a7s-builder",
+    "IA-pour-adultes/ai-best-video-tool",
+    "IdentityCop/car-negotiation-skill",
+    "MURAD135/AgeBloom",
+    "SirilLM/siri-llm",
+    "TiElixir/blender-anything",
+    "anthropics/rattle",
+    "azakhary/humanoit",
+    "bharinosha/portfolio-analysis",
+    "cayden970207/nb3-pixel-character-craft",
+    "ds-kimi/keytremor",
+    "facebookincubator/origami-oss",
+    "fundotinc/joyride",
+    "huizhi-ai/AI-IAM",
+    "icodehq/icode-dive",
+    "jd-opensource/AnyDive",
+    "jonathanmuller/NoModem",
+    "lymvista/DeskDive",
+    "naklecha/caramel-2",
+    "nexu-io/opentv",
+    "rustyardorg/rustyard",
+    "saadkamal/opensky",
+    "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "vanwayplus/open_solved_jepa",
+    "walidboulanouar/freefall",
+    "web-casa/divemakeup",
+    "xuliang2024/lowb",
+    "xzx34/PaperDraw",
+    "yushu-ing/MacOverseas"
    ]
   }
  ]
