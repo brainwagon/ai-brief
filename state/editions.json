@@ -1,5 +1,15 @@
 [
  {
+  "items": 22,
+  "sources": 12,
+  "picks": 3,
+  "unavailable": 1,
+  "unenriched": 0,
+  "considered": 153,
+  "date": "2026-12-22",
+  "teaser": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation"
+ },
+ {
   "items": 11,
   "sources": 12,
   "picks": 4,
