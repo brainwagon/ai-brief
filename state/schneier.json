@@ -2,22 +2,6 @@
  "source": "schneier",
  "snapshots": [
   {
-   "date": "2026-11-23",
-   "recorded_at": "2026-11-23T14:08:58Z",
-   "identities": [
-    "https://www.schneier.com/?p=72914",
-    "https://www.schneier.com/?p=72922",
-    "https://www.schneier.com/?p=72930",
-    "https://www.schneier.com/?p=72935",
-    "https://www.schneier.com/?p=72944",
-    "https://www.schneier.com/?p=72949",
-    "https://www.schneier.com/?p=72954",
-    "https://www.schneier.com/?p=72961",
-    "https://www.schneier.com/?p=72970",
-    "https://www.schneier.com/?p=73011"
-   ]
-  },
-  {
    "date": "2026-11-24",
    "recorded_at": "2026-11-24T14:08:20Z",
    "identities": [
@@ -463,6 +447,22 @@
     "https://www.schneier.com/?p=73172",
     "https://www.schneier.com/?p=73174",
     "https://www.schneier.com/?p=73193"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "recorded_at": "2026-12-23T14:03:16Z",
+   "identities": [
+    "https://www.schneier.com/?p=72980",
+    "https://www.schneier.com/?p=72984",
+    "https://www.schneier.com/?p=73115",
+    "https://www.schneier.com/?p=73128",
+    "https://www.schneier.com/?p=73153",
+    "https://www.schneier.com/?p=73156",
+    "https://www.schneier.com/?p=73172",
+    "https://www.schneier.com/?p=73174",
+    "https://www.schneier.com/?p=73193",
+    "https://www.schneier.com/?p=73203"
    ]
   }
  ]

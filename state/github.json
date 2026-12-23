@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-23",
-   "recorded_at": "2026-11-23T14:08:58Z",
-   "identities": [
-    "0xkaka/homeport",
-    "AFK-surf/xnulinux",
-    "CocoSgt/riemann-hypothesis-lean",
-    "EL4CTEO/fast-anything",
-    "INK-Q/agy-fast",
-    "ItsNotRexed/Hookshot",
-    "ItsNotRexed/Leonida",
-    "JimLiu/open-artifact",
-    "Lemxy/WinRust",
-    "MSNightmare/FastUnlock",
-    "R0Y00/Xbox2Windows",
-    "ThreatDefence/agentic-attack-detections",
-    "bookwjitchieni1986/blender-ai-mcp-addon",
-    "danielwh2/sprite-stacking",
-    "duwqijlk/google-trial-tool",
-    "hoangsvit/google-ai",
-    "hovocope135-tech/DSH-projects",
-    "iamajmeena/neonclipping",
-    "ivall/xcl",
-    "leanprover-community/riemann-hypothesis",
-    "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-    "nkjDSLcvanv/antigravity-codex-theme",
-    "omonkeyz/xbox-emulator",
-    "os6/nospeaker",
-    "realdody/americas-recomp",
-    "replit/datacat",
-    "sshkeda/minecraft-server-on-orange-cloud",
-    "sybil-solutions/skill-distill",
-    "tristanbuckmaster/navier-stokes",
-    "w01fb0ss/PiBot"
-   ]
-  },
-  {
    "date": "2026-11-24",
    "recorded_at": "2026-11-24T14:08:20Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "xuliang2024/lowb",
     "xzx34/PaperDraw",
     "yushu-ing/MacOverseas"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "recorded_at": "2026-12-23T14:03:16Z",
+   "identities": [
+    "21ar/open-ui",
+    "51bodila/101-percent-of-astra-6.3",
+    "Bndrwe/bob",
+    "JoasASantos/artex-arsenal-kit",
+    "LEXUGE/robotic",
+    "PycKamil/skyfall",
+    "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+    "RamCarrierHelix/Lumafly-Lantern",
+    "RitOnchain/opentick",
+    "Sudhendra/pretrain-index",
+    "Taichu-AI/ZDTaichu5.1-4B",
+    "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+    "anthropics/rattle",
+    "arkanapatrick/AI-Waifu-Generator",
+    "challmy/Sharkode",
+    "cicinauramaya/NemesIIS-Mitigation",
+    "erlansandi76/AI-Futa-Manhwa-Generator",
+    "forwardartisantell/Polling-Pulse",
+    "izulin/thinmatmul",
+    "jd-opensource/AnyDive",
+    "jonathanmuller/NoModem",
+    "julianpatrick73/Anime-AI-Image-Video-Generator",
+    "khanhduytran0/3uFPSync",
+    "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+    "qybaihe/skyphone",
+    "shellus/phonelink",
+    "soci-art/3uFPSync-iOS",
+    "the-shop/mitnc",
+    "web-casa/divemakeup",
+    "whstudio123/ChipCell"
    ]
   }
  ]

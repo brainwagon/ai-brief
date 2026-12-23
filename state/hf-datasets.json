@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-11-23",
-   "recorded_at": "2026-11-23T14:08:58Z",
-   "identities": [
-    "AJ-Gonzalez/qwen4-max-reasoning-250x",
-    "Angais/pixel-art-atlas-1.4m",
-    "Digitaluz/uzbek-language-corpus",
-    "HubLabs/HubEgo-100K",
-    "HuggingFaceFW/fineweb",
-    "HuggingFaceFW/fineweb-edu",
-    "ILSVRC/imagenet-1k",
-    "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-    "Jackrong/Qwen3.8-2.4T-A95B-Distill",
-    "JaimeMaLangue/JML-fon-speech-v1",
-    "KORMo-VL/EVIDENT",
-    "KORMo-VL/Ko-MultimodalMind2Web",
-    "KORMo-VL/Ko-Online-Mind2Web",
-    "KORMo-VL/Ko-Screenspot",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "TheAgenticDataCompany/open-yap-1k",
-    "Trelis/duplex-pre-training-yodas3-mimi",
-    "Vyber07/cyber-security",
-    "X-LANCE/SynthDCB",
-    "alphaXiv/AgentAlphaXiv",
-    "bones-studio/seed",
-    "ccore/ThreeJS-3D-Scenes-v2",
-    "cfahlgren1/tesla-fsd-drive-5min",
-    "codepawl/cmu-mocap-glb",
-    "google/multimodal-knowledge-agent",
-    "google/physical-engineerings-last-exam",
-    "laion/laion-audio-xl",
-    "nvidia/PhysicalAI-Human-1M-100K",
-    "nvidia/USDCraft-10K",
-    "nvidia/simready-assets"
-   ]
-  },
-  {
    "date": "2026-11-24",
    "recorded_at": "2026-11-24T14:08:20Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "nvidia/Nemotron-Personas-Malaysia",
     "nvidia/simready-assets",
     "r3nzsec/air-ds-2026-001-artex-mizan-chain"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "recorded_at": "2026-12-23T14:03:16Z",
+   "identities": [
+    "ArnieRamesh/CounterStrike-Dataset",
+    "DSFFGFG456/fable-5-coding-and-debugging-traces",
+    "Heronetic/ObviousQA",
+    "HuggingFaceFW/fineweb",
+    "HuggingFaceSwarms/antbench",
+    "ILSVRC/imagenet-1k",
+    "Idavidrein/gpqa",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "RPGForgeAI/librivox-character-voices",
+    "TheAgenticDataCompany/open-yap-1k",
+    "TinyNX/GroundInstruct",
+    "WhitzardAgent/CyberSecurity-1M",
+    "amalia-llm/lusopol",
+    "baselabs/nibbling-environments",
+    "biglam/historical-newspaper-photographs",
+    "bones-studio/seed",
+    "cais/hle",
+    "cyberplayground-bench/cyberplayground",
+    "ernie-research/Unlimited-SVG-Bench",
+    "gaia-benchmark/GAIA",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraTerminal",
+    "liumindmind/Fable-Kawaii-3D-ThreeJS",
+    "lllab/LLScenes",
+    "maurienne-ai/annas_archive_index_2026-02-08_parquet",
+    "maurienne-ai/annas_archive_index_2026-02-08_raw",
+    "nvidia/Nemotron-Personas-Malaysia",
+    "nvidia/simready-assets",
+    "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+    "uchicagobooth/SWE-Decision"
    ]
   }
  ]

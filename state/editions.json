@@ -1,5 +1,15 @@
 [
  {
+  "items": 25,
+  "sources": 12,
+  "picks": 4,
+  "unavailable": 1,
+  "unenriched": 0,
+  "considered": 161,
+  "date": "2026-12-23",
+  "teaser": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models"
+ },
+ {
   "items": 22,
   "sources": 12,
   "picks": 3,
