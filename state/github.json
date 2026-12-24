@@ -2,42 +2,6 @@
  "source": "github",
  "snapshots": [
   {
-   "date": "2026-11-24",
-   "recorded_at": "2026-11-24T14:08:20Z",
-   "identities": [
-    "4lwayz/portwatch-vi",
-    "AFK-surf/xnulinux",
-    "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-    "Avaneesh-Inamdar/Stream-Tube-Desktop",
-    "CocoSgt/riemann-hypothesis-lean",
-    "EL4CTEO/fast-anything",
-    "INK-Q/agy-fast",
-    "ItsNotRexed/Hookshot",
-    "MSNightmare/FastUnlock",
-    "Marvisak/VIctory",
-    "R0Y00/Xbox2Windows",
-    "ThreatDefence/agentic-attack-detections",
-    "danielwh2/sprite-stacking",
-    "deterministic-machines/deslop-please",
-    "duwqijlk/google-trial-tool",
-    "erkamyaman/safe-anything",
-    "hoangsvit/google-ai",
-    "iamajmeena/neonclipping",
-    "ivall/xcl",
-    "leanprover-community/riemann-hypothesis",
-    "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-    "omonkeyz/xbox-emulator",
-    "os6/nospeaker",
-    "qianyiai/kurocat",
-    "sshkeda/minecraft-server-on-orange-cloud",
-    "sybil-solutions/skill-distill",
-    "tristanbuckmaster/navier-stokes",
-    "ubiquitarianism/leonida",
-    "w01fb0ss/PiBot",
-    "xikhar/papercraft"
-   ]
-  },
-  {
    "date": "2026-11-25",
    "recorded_at": "2026-11-25T14:07:43Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "the-shop/mitnc",
     "web-casa/divemakeup",
     "whstudio123/ChipCell"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "recorded_at": "2026-12-24T14:05:16Z",
+   "identities": [
+    "21ar/open-ui",
+    "Bndrwe/bob",
+    "JoasASantos/artex-arsenal-kit",
+    "LEXUGE/robotic",
+    "PycKamil/skyfall",
+    "RealCodeGutter/Lossless-Scaling-Desktop",
+    "RitOnchain/opentick",
+    "Sudhendra/pretrain-index",
+    "Sujalx77/Rustyrar",
+    "Taichu-AI/ZDTaichu5.1-4B",
+    "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+    "binkljinokef/dsh-purge",
+    "cicinauramaya/NemesIIS-Mitigation",
+    "context-dot-dev/slopsans",
+    "cvhris144/uncensored-ai-photo-video-generators",
+    "erfanzar/inferrax",
+    "houlong-xiong/Harmonic-Reasoning",
+    "khang99kl/ai-pentest",
+    "khanhduytran0/3uFPSync",
+    "madriztra/Madify",
+    "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+    "qybaihe/skyphone",
+    "shellus/phonelink",
+    "soci-art/3uFPSync-iOS",
+    "taehnkim/webxtract",
+    "the-shop/mitnc",
+    "thom-heinrich/piratecontextprotocol",
+    "vunokfertoas/codex-jailbreak",
+    "whstudio123/ChipCell",
+    "zeeekh35k/deepseek-pojia"
    ]
   }
  ]

@@ -2,22 +2,6 @@
  "source": "wired",
  "snapshots": [
   {
-   "date": "2026-11-24",
-   "recorded_at": "2026-11-24T14:08:20Z",
-   "identities": [
-    "6ac542d4d51334ec05dbdfb7",
-    "6af62f9e3f2d552ac8ce19a0",
-    "6afb333a794f6e7c777b2bd6",
-    "6aff54f5dedf491d3bbcabcb",
-    "6b0079848a18277ad68d6fd0",
-    "6b008fb25f35c47a5c1160d8",
-    "6b00a370dedf491d3bbcb843",
-    "6b043f405f8e6c0d7b84ae91",
-    "6b04481620864bfc4bb454ed",
-    "6b04637f3a3ef1d1be5c9fbf"
-   ]
-  },
-  {
    "date": "2026-11-25",
    "recorded_at": "2026-11-25T14:07:43Z",
    "identities": [
@@ -459,6 +443,22 @@
     "6b1af789c334233a99274305",
     "6b1b09b9c334233a99274b40",
     "6b205602ae0255a5503b73be",
+    "6b23b674937e836bbabb557b",
+    "6b256733d011319caec61ee3",
+    "6b256a99de91bf915b2366ae",
+    "6b29684d38c23f333067acca"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "recorded_at": "2026-12-24T14:05:16Z",
+   "identities": [
+    "6abe996838929764b2271cbd",
+    "6b1aea6a1fb867df605b896b",
+    "6b1af789c334233a99274305",
+    "6b1b0787c5c4c89e6fbbf499",
+    "6b1b09b9c334233a99274b40",
+    "6b1b0b2a4246e5f8c5c454db",
     "6b23b674937e836bbabb557b",
     "6b256733d011319caec61ee3",
     "6b256a99de91bf915b2366ae",
