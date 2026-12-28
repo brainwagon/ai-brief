@@ -1,5 +1,15 @@
 [
  {
+  "items": 16,
+  "sources": 12,
+  "picks": 3,
+  "unavailable": 1,
+  "unenriched": 0,
+  "considered": 71,
+  "date": "2026-12-28",
+  "teaser": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule"
+ },
+ {
   "items": 7,
   "sources": 12,
   "picks": 3,
