@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-12-01",
-   "recorded_at": "2026-12-01T14:06:22Z",
-   "identities": [
-    "3DCodeFactory/3DCodeFactory",
-    "Angais/pixel-art-atlas-1.4m",
-    "Digitaluz/uzbek-language-corpus",
-    "HuggingFaceFW/fineweb",
-    "ILSVRC/imagenet-1k",
-    "Inception3D/HABI-12K",
-    "Interhuman/social-signal-bench",
-    "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-    "KantaHayashiAI/ClimbLab-Ja",
-    "Lego-X/UXInteract",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "OpenMOSS-Team/GTAVI-preview",
-    "Vyber07/cyber-security",
-    "bones-studio/seed",
-    "ccore/CCORE-Web-Designs",
-    "ccore/ThreeJS-3D-Scenes-v2",
-    "datapointai/multilingual-tts-ad-human-preferences-270k",
-    "facedev0/cs2-chat-toxicity-5m",
-    "fka/prompts.chat",
-    "gaia-benchmark/GAIA",
-    "google/physical-engineerings-last-exam",
-    "harness-hub/UltraTerminals",
-    "inclusionAI/LingSante-MedGuard",
-    "liumindmind/Fable-Kawaii-3D-ThreeJS",
-    "nvidia/PhysicalAI-Autonomous-Vehicles",
-    "nvidia/USDCraft-10K",
-    "nvidia/simready-assets",
-    "poseljacob/tweet-human-vs-ai-v5",
-    "roneneldan/TinyStories",
-    "yurun-chen/EgoUseBench"
-   ]
-  },
-  {
    "date": "2026-12-02",
    "recorded_at": "2026-12-02T14:06:21Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "saltlux/EthicsAI-K-Culture-VQA",
     "stdlogits/bing-chat-sydney",
     "uchicagobooth/SWE-Decision"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "recorded_at": "2026-12-31T14:08:15Z",
+   "identities": [
+    "BOB12311/Orpheus_Hearing",
+    "DSFFGFG456/fable-5-coding-and-debugging-traces",
+    "HuggingFaceFW/fineweb",
+    "ILSVRC/imagenet-1k",
+    "MUNightmare/MUEcontent",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "WaltonFuture/Riemann-8K-SFT",
+    "YiMu-VidGen/CodeWorld-Bench",
+    "aimar00/OpenFrontier-10K",
+    "bones-studio/seed",
+    "codepawl/simready-glb",
+    "cyberplayground-bench/cyberplayground",
+    "espnet/yodas3.1",
+    "gaia-benchmark/GAIA",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraCyber",
+    "harness-hub/UltraTerminal",
+    "josie-labs/JOSIE-Live-0-Duplex-180H",
+    "lllab/LLScenes",
+    "m-a-p/FineFineWeb",
+    "maurienne-ai/annas_archive_index_2026-02-08_parquet",
+    "maurienne-ai/annas_archive_index_2026-02-08_raw",
+    "nvidia/simready-assets",
+    "nvidia/simready-central-library",
+    "openai/gsm8k",
+    "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+    "saltlux/EthicsAI-K-Culture-VQA",
+    "stdlogits/bing-chat-sydney",
+    "uchicagobooth/SWE-Decision",
+    "venvoo/china-a-share-l2-level2-limit-order-book-tick-data"
    ]
   }
  ]
