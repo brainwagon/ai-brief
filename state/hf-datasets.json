@@ -2,42 +2,6 @@
  "source": "hf-datasets",
  "snapshots": [
   {
-   "date": "2026-12-03",
-   "recorded_at": "2026-12-03T14:06:40Z",
-   "identities": [
-    "Angais/pixel-art-atlas-1.4m",
-    "ArnieRamesh/CounterStrike-Dataset",
-    "HuggingFaceFW/fineweb",
-    "ILSVRC/imagenet-1k",
-    "Inception3D/HABI-12K",
-    "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-    "Lego-X/UXInteract",
-    "LiquidAI/audio-fc",
-    "LumineResearch/Lumine2-data",
-    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-    "OpenMOSS-Team/GTAVI-preview",
-    "PrevisWorld/PrevisWorld",
-    "ScaleAI/cooperation-bench",
-    "Vinyeh/AutoOntologyBench",
-    "Vyber07/cyber-security",
-    "Wulinjuan/CULTURE-MT",
-    "ZijunCui/IsaacWave",
-    "bones-studio/seed",
-    "ccore/ThreeJS-3D-Scenes-v2",
-    "codepawl/kicad-3d-glb",
-    "facedev0/cs2-chat-toxicity-5m",
-    "gaia-benchmark/GAIA",
-    "google/physical-engineerings-last-exam",
-    "harness-hub/UltraTerminal",
-    "liumindmind/Fable-Kawaii-3D-ThreeJS",
-    "nvidia/PhysicalAI-Autonomous-Vehicles",
-    "nvidia/USDCraft-10K",
-    "nvidia/USDCraft-Daily-10K",
-    "nvidia/simready-assets",
-    "poseljacob/tweet-human-vs-ai-v5"
-   ]
-  },
-  {
    "date": "2026-12-04",
    "recorded_at": "2026-12-04T14:01:44Z",
    "identities": [
@@ -1043,6 +1007,42 @@
     "stdlogits/bing-chat-sydney",
     "uchicagobooth/SWE-Decision",
     "venvoo/china-a-share-l2-level2-limit-order-book-tick-data"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "recorded_at": "2027-01-02T14:01:05Z",
+   "identities": [
+    "Angais/pixel-art-atlas-1.4m",
+    "BOB12311/Orpheus_Hearing",
+    "HuggingFaceFW/fineweb",
+    "ILSVRC/imagenet-1k",
+    "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+    "WaltonFuture/Riemann-8K-SFT",
+    "YiMu-VidGen/CodeWorld-Bench",
+    "aimar00/OpenFrontier-10K",
+    "bones-studio/seed",
+    "cais/hle",
+    "codepawl/simready-glb",
+    "commoncrawl/atlantic-cc-v1.0",
+    "cyberplayground-bench/cyberplayground",
+    "espnet/yodas3.1",
+    "gaia-benchmark/GAIA",
+    "google/fleurs",
+    "google/physical-engineerings-last-exam",
+    "harness-hub/UltraTerminal",
+    "lmsys/lmsys-chat-1m",
+    "maurienne-ai/annas_archive_index_2026-02-08_parquet",
+    "nvidia/USDCraft-Daily-10K",
+    "nvidia/simready-assets",
+    "nvidia/simready-central-library",
+    "openai/gsm8k",
+    "roneneldan/TinyStories",
+    "saltlux/EthicsAI-K-Culture-VQA",
+    "stdlogits/bing-chat-sydney",
+    "uchicagobooth/SWE-Decision",
+    "venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+    "wikimedia/wikipedia"
    ]
   }
  ]
